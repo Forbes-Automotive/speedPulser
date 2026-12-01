@@ -1,0 +1,58 @@
+{
+  "product": "SpeedPulser",
+  "subtitle": "Installation & Assembly Manual",
+  "firmware": "5.10",
+  "repo": "https://github.com/Forbes-Automotive/speedPulser",
+  "pdf_name": "SpeedPulser-Installation-Manual",
+  "cover_image": "Images/exploded-view.png",
+  "vars": {
+    "repo_name": "Forbes-Automotive/speedPulser",
+    "repo_url": "https://github.com/Forbes-Automotive/speedPulser",
+    "fuse": "not needed on the V5 board, which has its own 4 A resettable fuse on the 12 V input; on an older board a 2 A or 3 A fuse",
+    "power_feed": "The SpeedPulser wants **ignition-switched 12 V** (live only with the ignition on), e.g. the cluster's own ignition feed.",
+    "disclaimer_extra": "**Speed readings.** The needle shows the speed measured at the gearbox (or the speed Can2Cluster sends), converted through your calibration. Treat it as approximate: tyre size, wear and calibration all affect it. Forbes Automotive accepts no responsibility for incorrect speed readings or any speed-related incident."
+  },
+  "plugs": [
+    {
+      "id": "input",
+      "type": "xh",
+      "pins": 3,
+      "title": "Input plug (3-pin JST XH)",
+      "subtitle": "Plug face, latch ribs up. Pin 1 is nearest the board edge.",
+      "labels": ["+12 V ignition", "Ground", "Speed signal"],
+      "colours": ["black", "white", "red"]
+    },
+    {
+      "id": "motor",
+      "type": "xh",
+      "pins": 5,
+      "title": "Motor plug (5-pin JST XH)",
+      "subtitle": "Plug face, latch ribs up. Colours are the motor's own leads.",
+      "labels": ["Motor +", "Feedback (FG)", "Direction", "Motor ground", "PWM"],
+      "colours": ["red", "white", "yellow", "black", "blue"]
+    }
+  ],
+  "stills": [
+    {
+      "src": "Images/installation-video.mp4",
+      "width": 640,
+      "frames": {
+        "step-as-shipped": "t=3.6",
+        "step-undo-screws": "t=6.2",
+        "step-slide-out": "t=8.8",
+        "step-shaft-in": "t=11.6",
+        "step-tap-home": "t=14.2",
+        "step-spin-true": "t=17.0",
+        "step-refit": "t=22.4",
+        "step-flush": "t=27.8",
+        "step-onto-spigot": "t=30.6",
+        "step-securing-pins": "t=35.8",
+        "step-wiring": "t=41.3",
+        "step-join-wifi": "t=44.2",
+        "step-capture-mark": "t=54.7",
+        "step-auto-fill": "t=57.4",
+        "step-speed-test": "t=62.8"
+      }
+    }
+  ]
+}

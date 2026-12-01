@@ -6,6 +6,8 @@ It is based on a **LOLIN C3 Mini (ESP32-C3)** and drives a **TY3816B** BLDC moto
 
 ![SpeedPulser V5 exploded view: lid, ESP32-C3 module, PCB, base, motor, coupler, brass drive shaft, speedo housing and screws](/Images/exploded-view.png)
 
+**Installation & Assembly Manual:** [read it on GitHub](docs/INSTALLATION.md) or [download the print-ready PDF](docs/SpeedPulser-Installation-Manual.pdf): plugs and pins, wiring, fitting and first setup, step by step.
+
 ## Contents
 
 - [Features](#features)
