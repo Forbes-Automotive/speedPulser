@@ -26,6 +26,7 @@ Every file is named `sp_speedo_<car or thread>_<fitting>.stl`. The superseded ve
 | `ford` | `sp_speedo_ford.stl`, `sp_speedo_ford-escort.stl` | Ford, Ford Escort | 50 mm square flange | Yes | Escort: yes |
 | `ford` | `sp_speedo_ford-transit-mk3.stl` | Ford Transit MK3 | 50 mm square flange | No | No |
 | `ford` | `post-mount_NOTES.md` | Ford post-mount, two-part version. Notes only: no STLs yet | | | |
+| `holden` | `sp_speedo_holden-hq.stl` | Holden HQ, VDO Australia clip-on (based on the Ford housing: 10 mm longer, tip stop, Ø16.2 bore, two retaining pins). See `hq-clip-on_NOTES.md` | 50 mm square flange, 74 mm long | Yes | No |
 | `fiat` | `sp_speedo_fiat-uno.stl` | Fiat Uno (V2) | 50 mm square flange | Yes | Yes |
 | `isuzu` | `sp_speedo_isuzu.stl` | Isuzu | 50 mm square flange | No | No |
 | `delorean` | `sp_speedo_delorean_thread-insert.stl` | DeLorean DMC-12. This is an insert, not a full housing | Ø19 insert | No | No |
@@ -33,6 +34,7 @@ Every file is named `sp_speedo_<car or thread>_<fitting>.stl`. The superseded ve
 | `common` | `sp_coupler.stl` / `.step`, `sp_coupler_screw-lock.stl` | Drive coupler used in every housing (6 mm D to the motor, 2.85 mm square to the speedo); screw-lock version for the 8 mm tang | Ø12 × 14.3 | Coupler: yes | |
 | `accessories` | `sp_clip_v3.stl`, `sp_clip_v3_tab.stl` | Clip, latest version, with and without the tab | | No | |
 | `scripts` | `adapt_mk1_screwlock.py`, `build_screwlock_adapter.py` | Scripts that generated the screw-lock housing and coupler | | | |
+| `scripts\holden-hq` | `build_holden.py` + helpers | Script that generated the Holden HQ housing from `sp_speedo_ford.stl` | | | |
 
 ## old
 
