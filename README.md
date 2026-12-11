@@ -82,7 +82,7 @@ It is based on a **LOLIN C3 Mini (ESP32-C3)** and drives a **TY3816B** BLDC moto
 
 These are the built-in presets for legacy (PWM-only) boards. On a V5 board you calibrate your own cluster with [Drive Calibration](#drive-calibration-voltage-board).
 
-> New models, calibrations and corrections are very welcome: send them in via GitHub or Discord.
+> New models, calibrations and corrections are very welcome: send them in via GitHub or [Discord](https://forbes-automotive.com/discord).
 
 ---
 
