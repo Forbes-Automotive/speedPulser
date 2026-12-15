@@ -16,6 +16,7 @@ Every file is named `sp_speedo_<car or thread>_<fitting>.stl`. The superseded ve
 | `mercedes` | `sp_speedo_merc-w124.stl` | Mercedes W124 | Ø47 round | Yes | **No W124 profile** |
 | `mercedes` | `sp_speedo_merc-w124_long-neck.stl` | W124, longer neck (one customer's car) | Ø47 round | No | No |
 | `smiths` | `sp_speedo_smiths_5-8in-unf_wide.stl` / `_narrow.stl` | Smiths, 5/8" UNF thread | 50 mm square / Ø47 round | Yes | Yes (70 / 90 / 150 mph) |
+| `smiths` | `sp_speedo_smiths_5-8in-unf_lamp.stl` | Smiths, 5/8" UNF, with a panel lamp right beside the drive (narrow housing with the last 12 mm of the nose slimmed to Ø20). See `5-8in-unf-lamp_NOTES.md` | Ø47 round, Ø20 nose | Yes | Yes (Smiths profiles) |
 | `smiths` | `sp_speedo_smiths_m12.stl` | Smiths, M12 thread | Ø47 round | No | Smiths profiles |
 | `volvo` | `sp_speedo_volvo_m12x1-0_wide.stl` / `_narrow.stl` | Volvo, M12×1.0 thread | Ø47 round | Narrow only | No |
 | `volvo` | `sp_speedo_volvo_m18x1-5.stl` | Volvo and other M18×1.5 speedos | Ø47 round, extended nose | Yes | No |
@@ -35,6 +36,7 @@ Every file is named `sp_speedo_<car or thread>_<fitting>.stl`. The superseded ve
 | `common` | `sp_coupler.stl` / `.step`, `sp_coupler_screw-lock.stl` | Drive coupler used in every housing (6 mm D to the motor, 2.85 mm square to the speedo); screw-lock version for the 8 mm tang | Ø12 × 14.3 | Coupler: yes | |
 | `accessories` | `sp_clip_v3.stl`, `sp_clip_v3_tab.stl` | Clip, latest version, with and without the tab | | No | |
 | `scripts` | `adapt_mk1_screwlock.py`, `build_screwlock_adapter.py` | Scripts that generated the screw-lock housing and coupler | | | |
+| `scripts\smiths-lamp` | `build_smiths_lamp.py` + helpers | Script that generated the Smiths 5/8" UNF lamp-clearance housing from `sp_speedo_smiths_5-8in-unf_narrow.stl` | | | |
 | `scripts\rs2000` | `build_rs2000.py` + helpers | Script that generated the Escort Mk2 RS2000 housing from `sp_speedo_reliant-scimitar.stl` | | | |
 | `scripts\holden-hq` | `build_holden.py` + helpers | Script that generated the Holden HQ housing from `sp_speedo_ford.stl` | | | |
 
